@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+  <EntityContainerMapping StorageEntityContainer="Model1StoreContainer" CdmEntityContainer="Model1Container">
+    <EntitySetMapping Name="Personas">
+      <EntityTypeMapping TypeName="IsTypeOf(Model1.Persona)">
+        <MappingFragment StoreEntitySet="Personas">
+          <ScalarProperty Name="IdPersona" ColumnName="IdPersona" />
+          <ScalarProperty Name="Nombre" ColumnName="Nombre" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Clase_Animales">
+      <EntityTypeMapping TypeName="IsTypeOf(Model1.Clase_Animal)">
+        <MappingFragment StoreEntitySet="Clase_Animales">
+          <ScalarProperty Name="IdClase" ColumnName="IdClase" />
+          <ScalarProperty Name="Descripcion" ColumnName="Descripcion" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Mascotas">
+      <EntityTypeMapping TypeName="IsTypeOf(Model1.Mascotas)">
+        <MappingFragment StoreEntitySet="Mascotas">
+          <ScalarProperty Name="IdMascota" ColumnName="IdMascota" />
+          <ScalarProperty Name="Clase" ColumnName="Clase" />
+          <ScalarProperty Name="Persona" ColumnName="Persona" />
+          <ScalarProperty Name="Nombre" ColumnName="Nombre" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <AssociationSetMapping Name="Clase_AnimalMascotas" TypeName="Model1.Clase_AnimalMascotas" StoreEntitySet="Mascotas">
+      <EndProperty Name="Clase_Animal">
+        <ScalarProperty Name="IdClase" ColumnName="Clase_Animal_IdClase" />
+      </EndProperty>
+      <EndProperty Name="Mascotas">
+        <ScalarProperty Name="IdMascota" ColumnName="IdMascota" />
+      </EndProperty>
+    </AssociationSetMapping>
+    <AssociationSetMapping Name="PersonaMascotas" TypeName="Model1.PersonaMascotas" StoreEntitySet="Mascotas">
+      <EndProperty Name="Persona">
+        <ScalarProperty Name="IdPersona" ColumnName="Persona1_IdPersona" />
+      </EndProperty>
+      <EndProperty Name="Mascotas">
+        <ScalarProperty Name="IdMascota" ColumnName="IdMascota" />
+      </EndProperty>
+    </AssociationSetMapping>
+  </EntityContainerMapping>
+</Mapping>

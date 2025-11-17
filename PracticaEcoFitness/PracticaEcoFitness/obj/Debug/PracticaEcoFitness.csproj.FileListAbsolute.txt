@@ -1,0 +1,8 @@
+C:\Users\LOBEZNO\Desktop\Developer\Tajamar\C#\Linq\PracticaEcoFitness\PracticaEcoFitness\bin\Debug\PracticaEcoFitness.exe.config
+C:\Users\LOBEZNO\Desktop\Developer\Tajamar\C#\Linq\PracticaEcoFitness\PracticaEcoFitness\bin\Debug\PracticaEcoFitness.exe
+C:\Users\LOBEZNO\Desktop\Developer\Tajamar\C#\Linq\PracticaEcoFitness\PracticaEcoFitness\bin\Debug\PracticaEcoFitness.pdb
+C:\Users\LOBEZNO\Desktop\Developer\Tajamar\C#\Linq\PracticaEcoFitness\PracticaEcoFitness\obj\Debug\PracticaEcoFitness.csproj.AssemblyReference.cache
+C:\Users\LOBEZNO\Desktop\Developer\Tajamar\C#\Linq\PracticaEcoFitness\PracticaEcoFitness\obj\Debug\PracticaEcoFitness.csproj.CoreCompileInputs.cache
+C:\Users\LOBEZNO\Desktop\Developer\Tajamar\C#\Linq\PracticaEcoFitness\PracticaEcoFitness\obj\Debug\PracticaEcoFitness.exe
+C:\Users\LOBEZNO\Desktop\Developer\Tajamar\C#\Linq\PracticaEcoFitness\PracticaEcoFitness\obj\Debug\PracticaEcoFitness.pdb
+C:\Users\LOBEZNO\Desktop\Developer\Tajamar\C#\Linq\PracticaEcoFitness\PracticaEcoFitness\obj\Debug\PracticaEcoFitness.exe.config

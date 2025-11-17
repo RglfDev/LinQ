@@ -1,0 +1,93 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\LOBEZNO\\Desktop\\Developer\\Tajamar\\C#\\Linq\\AppLibros\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A90188C0-091E-44EB-976F-F34CFC421A38}|AppLibros\\AppLibros.csproj|c:\\users\\lobezno\\desktop\\developer\\tajamar\\c#\\linq\\applibros\\applibros\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A90188C0-091E-44EB-976F-F34CFC421A38}|AppLibros\\AppLibros.csproj|solutionrelative:applibros\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A90188C0-091E-44EB-976F-F34CFC421A38}|AppLibros\\AppLibros.csproj|c:\\users\\lobezno\\desktop\\developer\\tajamar\\c#\\linq\\applibros\\applibros\\books.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A90188C0-091E-44EB-976F-F34CFC421A38}|AppLibros\\AppLibros.csproj|solutionrelative:applibros\\books.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A90188C0-091E-44EB-976F-F34CFC421A38}|AppLibros\\AppLibros.csproj|c:\\users\\lobezno\\desktop\\developer\\tajamar\\c#\\linq\\applibros\\applibros\\sampledata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A90188C0-091E-44EB-976F-F34CFC421A38}|AppLibros\\AppLibros.csproj|solutionrelative:applibros\\sampledata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A90188C0-091E-44EB-976F-F34CFC421A38}|AppLibros\\AppLibros.csproj|c:\\users\\lobezno\\desktop\\developer\\tajamar\\c#\\linq\\applibros\\applibros\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A90188C0-091E-44EB-976F-F34CFC421A38}|AppLibros\\AppLibros.csproj|solutionrelative:applibros\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SampleData.cs",
+              "DocumentMoniker": "C:\\Users\\LOBEZNO\\Desktop\\Developer\\Tajamar\\C#\\Linq\\AppLibros\\AppLibros\\SampleData.cs",
+              "RelativeDocumentMoniker": "AppLibros\\SampleData.cs",
+              "ToolTip": "C:\\Users\\LOBEZNO\\Desktop\\Developer\\Tajamar\\C#\\Linq\\AppLibros\\AppLibros\\SampleData.cs",
+              "RelativeToolTip": "AppLibros\\SampleData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T10:08:25.943Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Books.cs",
+              "DocumentMoniker": "C:\\Users\\LOBEZNO\\Desktop\\Developer\\Tajamar\\C#\\Linq\\AppLibros\\AppLibros\\Books.cs",
+              "RelativeDocumentMoniker": "AppLibros\\Books.cs",
+              "ToolTip": "C:\\Users\\LOBEZNO\\Desktop\\Developer\\Tajamar\\C#\\Linq\\AppLibros\\AppLibros\\Books.cs",
+              "RelativeToolTip": "AppLibros\\Books.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAmwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T11:11:04.724Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Users\\LOBEZNO\\Desktop\\Developer\\Tajamar\\C#\\Linq\\AppLibros\\AppLibros\\Book.cs",
+              "RelativeDocumentMoniker": "AppLibros\\Book.cs",
+              "ToolTip": "C:\\Users\\LOBEZNO\\Desktop\\Developer\\Tajamar\\C#\\Linq\\AppLibros\\AppLibros\\Book.cs",
+              "RelativeToolTip": "AppLibros\\Book.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T11:10:06.67Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\LOBEZNO\\Desktop\\Developer\\Tajamar\\C#\\Linq\\AppLibros\\AppLibros\\Program.cs",
+              "RelativeDocumentMoniker": "AppLibros\\Program.cs",
+              "ToolTip": "C:\\Users\\LOBEZNO\\Desktop\\Developer\\Tajamar\\C#\\Linq\\AppLibros\\AppLibros\\Program.cs*",
+              "RelativeToolTip": "AppLibros\\Program.cs*",
+              "ViewState": "AgIAAEABAAAAAAAAAAAmwGEBAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T09:18:54.391Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

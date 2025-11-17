@@ -1,0 +1,65 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="Model1.Store" Alias="Self" Provider="System.Data.SqlClient" ProviderManifestToken="2012" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+  <EntityContainer Name="Model1StoreContainer">
+    <EntitySet Name="Personas" EntityType="Model1.Store.Personas" store:Type="Tables" Schema="dbo" />
+    <EntitySet Name="Clase_Animales" EntityType="Model1.Store.Clase_Animales" store:Type="Tables" Schema="dbo" />
+    <EntitySet Name="Mascotas" EntityType="Model1.Store.Mascotas" store:Type="Tables" Schema="dbo" />
+    <AssociationSet Name="Clase_AnimalMascotas" Association="Model1.Store.Clase_AnimalMascotas">
+      <End Role="Clase_Animal" EntitySet="Clase_Animales" />
+      <End Role="Mascotas" EntitySet="Mascotas" />
+    </AssociationSet>
+    <AssociationSet Name="PersonaMascotas" Association="Model1.Store.PersonaMascotas">
+      <End Role="Persona" EntitySet="Personas" />
+      <End Role="Mascotas" EntitySet="Mascotas" />
+    </AssociationSet>
+  </EntityContainer>
+  <EntityType Name="Personas">
+    <Key>
+      <PropertyRef Name="IdPersona" />
+    </Key>
+    <Property Name="IdPersona" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="Nombre" Type="nvarchar(max)" Nullable="false" />
+  </EntityType>
+  <EntityType Name="Clase_Animales">
+    <Key>
+      <PropertyRef Name="IdClase" />
+    </Key>
+    <Property Name="IdClase" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="Descripcion" Type="nvarchar(max)" Nullable="false" />
+  </EntityType>
+  <EntityType Name="Mascotas">
+    <Key>
+      <PropertyRef Name="IdMascota" />
+    </Key>
+    <Property Name="IdMascota" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="Clase" Type="int" Nullable="false" />
+    <Property Name="Persona" Type="int" Nullable="false" />
+    <Property Name="Nombre" Type="nvarchar(max)" Nullable="false" />
+    <Property Name="Clase_Animal_IdClase" Type="int" Nullable="false" />
+    <Property Name="Persona1_IdPersona" Type="int" Nullable="false" />
+  </EntityType>
+  <Association Name="Clase_AnimalMascotas">
+    <End Role="Clase_Animal" Type="Model1.Store.Clase_Animales" Multiplicity="1" />
+    <End Role="Mascotas" Type="Model1.Store.Mascotas" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Clase_Animal">
+        <PropertyRef Name="IdClase" />
+      </Principal>
+      <Dependent Role="Mascotas">
+        <PropertyRef Name="Clase_Animal_IdClase" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="PersonaMascotas">
+    <End Role="Persona" Type="Model1.Store.Personas" Multiplicity="1" />
+    <End Role="Mascotas" Type="Model1.Store.Mascotas" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Persona">
+        <PropertyRef Name="IdPersona" />
+      </Principal>
+      <Dependent Role="Mascotas">
+        <PropertyRef Name="Persona1_IdPersona" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+</Schema>

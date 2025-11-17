@@ -1,0 +1,8 @@
+C:\Users\LOBEZNO\Desktop\Developer\Tajamar\C#\Linq\PracticandoLinq\PracticandoLinq\bin\Debug\PracticandoLinq.exe.config
+C:\Users\LOBEZNO\Desktop\Developer\Tajamar\C#\Linq\PracticandoLinq\PracticandoLinq\bin\Debug\PracticandoLinq.exe
+C:\Users\LOBEZNO\Desktop\Developer\Tajamar\C#\Linq\PracticandoLinq\PracticandoLinq\bin\Debug\PracticandoLinq.pdb
+C:\Users\LOBEZNO\Desktop\Developer\Tajamar\C#\Linq\PracticandoLinq\PracticandoLinq\obj\Debug\PracticandoLinq.csproj.AssemblyReference.cache
+C:\Users\LOBEZNO\Desktop\Developer\Tajamar\C#\Linq\PracticandoLinq\PracticandoLinq\obj\Debug\PracticandoLinq.csproj.CoreCompileInputs.cache
+C:\Users\LOBEZNO\Desktop\Developer\Tajamar\C#\Linq\PracticandoLinq\PracticandoLinq\obj\Debug\PracticandoLinq.exe
+C:\Users\LOBEZNO\Desktop\Developer\Tajamar\C#\Linq\PracticandoLinq\PracticandoLinq\obj\Debug\PracticandoLinq.pdb
+C:\Users\LOBEZNO\Desktop\Developer\Tajamar\C#\Linq\PracticandoLinq\PracticandoLinq\obj\Debug\PracticandoLinq.exe.config

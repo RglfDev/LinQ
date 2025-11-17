@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema xmlns="http://schemas.microsoft.com/ado/2009/11/edm" xmlns:cg="http://schemas.microsoft.com/ado/2006/04/codegeneration" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" Namespace="Model1" Alias="Self" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" annotation:UseStrongSpatialTypes="false">
+  <EntityContainer Name="Model1Container" annotation:LazyLoadingEnabled="true">
+    <EntitySet Name="Clientes" EntityType="Model1.Clientes" />
+    <EntitySet Name="Productos" EntityType="Model1.Productos" />
+    <EntitySet Name="Orders" EntityType="Model1.Orders" />
+    <AssociationSet Name="ClientesOrders" Association="Model1.ClientesOrders">
+      <End Role="Clientes" EntitySet="Clientes" />
+      <End Role="Orders" EntitySet="Orders" />
+    </AssociationSet>
+    <AssociationSet Name="ProductosOrders" Association="Model1.ProductosOrders">
+      <End Role="Productos" EntitySet="Productos" />
+      <End Role="Orders" EntitySet="Orders" />
+    </AssociationSet>
+  </EntityContainer>
+  <EntityType Name="Clientes">
+    <Key>
+      <PropertyRef Name="Id_Client" />
+    </Key>
+    <Property Name="Id_Client" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="CompanyName" Type="String" Nullable="false" />
+    <Property Name="Address" Type="String" Nullable="false" />
+    <Property Name="Phone" Type="String" Nullable="false" />
+    <NavigationProperty Name="Orders" Relationship="Model1.ClientesOrders" FromRole="Clientes" ToRole="Orders" />
+  </EntityType>
+  <EntityType Name="Productos">
+    <Key>
+      <PropertyRef Name="Id_Product" />
+    </Key>
+    <Property Name="Id_Product" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="ProductName" Type="String" Nullable="false" />
+    <Property Name="UnitPrice" Type="Int32" Nullable="false" />
+    <NavigationProperty Name="Orders" Relationship="Model1.ProductosOrders" FromRole="Productos" ToRole="Orders" />
+  </EntityType>
+  <EntityType Name="Orders">
+    <Key>
+      <PropertyRef Name="Id_Order" />
+    </Key>
+    <Property Name="Id_Order" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Quantity" Type="Int32" Nullable="false" />
+    <Property Name="Client" Type="Int32" Nullable="false" />
+    <Property Name="Product" Type="Int32" Nullable="false" />
+    <NavigationProperty Name="Clientes" Relationship="Model1.ClientesOrders" FromRole="Orders" ToRole="Clientes" />
+    <NavigationProperty Name="Productos" Relationship="Model1.ProductosOrders" FromRole="Orders" ToRole="Productos" />
+  </EntityType>
+  <Association Name="ClientesOrders">
+    <End Type="Model1.Clientes" Role="Clientes" Multiplicity="1" />
+    <End Type="Model1.Orders" Role="Orders" Multiplicity="*" />
+  </Association>
+  <Association Name="ProductosOrders">
+    <End Type="Model1.Productos" Role="Productos" Multiplicity="1" />
+    <End Type="Model1.Orders" Role="Orders" Multiplicity="*" />
+  </Association>
+</Schema>

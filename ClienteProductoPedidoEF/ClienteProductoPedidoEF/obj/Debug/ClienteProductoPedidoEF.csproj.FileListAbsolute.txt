@@ -1,0 +1,13 @@
+C:\Users\Alumnos MCSD Tarde\Desktop\VS\ClienteProductoPedidoEF\ClienteProductoPedidoEF\bin\Debug\ClienteProductoPedidoEF.exe.config
+C:\Users\Alumnos MCSD Tarde\Desktop\VS\ClienteProductoPedidoEF\ClienteProductoPedidoEF\bin\Debug\ClienteProductoPedidoEF.exe
+C:\Users\Alumnos MCSD Tarde\Desktop\VS\ClienteProductoPedidoEF\ClienteProductoPedidoEF\bin\Debug\ClienteProductoPedidoEF.pdb
+C:\Users\Alumnos MCSD Tarde\Desktop\VS\ClienteProductoPedidoEF\ClienteProductoPedidoEF\bin\Debug\EntityFramework.dll
+C:\Users\Alumnos MCSD Tarde\Desktop\VS\ClienteProductoPedidoEF\ClienteProductoPedidoEF\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\Alumnos MCSD Tarde\Desktop\VS\ClienteProductoPedidoEF\ClienteProductoPedidoEF\bin\Debug\EntityFramework.xml
+C:\Users\Alumnos MCSD Tarde\Desktop\VS\ClienteProductoPedidoEF\ClienteProductoPedidoEF\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\Alumnos MCSD Tarde\Desktop\VS\ClienteProductoPedidoEF\ClienteProductoPedidoEF\obj\Debug\ClienteProductoPedidoEF.csproj.AssemblyReference.cache
+C:\Users\Alumnos MCSD Tarde\Desktop\VS\ClienteProductoPedidoEF\ClienteProductoPedidoEF\obj\Debug\ClienteProductoPedidoEF.csproj.CoreCompileInputs.cache
+C:\Users\Alumnos MCSD Tarde\Desktop\VS\ClienteProductoPedidoEF\ClienteProductoPedidoEF\obj\Debug\ClienteP.18FE74F5.Up2Date
+C:\Users\Alumnos MCSD Tarde\Desktop\VS\ClienteProductoPedidoEF\ClienteProductoPedidoEF\obj\Debug\ClienteProductoPedidoEF.exe
+C:\Users\Alumnos MCSD Tarde\Desktop\VS\ClienteProductoPedidoEF\ClienteProductoPedidoEF\obj\Debug\ClienteProductoPedidoEF.pdb
+C:\Users\Alumnos MCSD Tarde\Desktop\VS\ClienteProductoPedidoEF\ClienteProductoPedidoEF\obj\Debug\ClienteProductoPedidoEF.exe.config

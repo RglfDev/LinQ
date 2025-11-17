@@ -1,0 +1,73 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\LOBEZNO\\Desktop\\Linq\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{22773DDD-1A67-4A19-A8CE-6CB67E6698E9}|Linq\\Linq.csproj|c:\\users\\lobezno\\desktop\\linq\\linq\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22773DDD-1A67-4A19-A8CE-6CB67E6698E9}|Linq\\Linq.csproj|solutionrelative:linq\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22773DDD-1A67-4A19-A8CE-6CB67E6698E9}|Linq\\Linq.csproj|C:\\Users\\LOBEZNO\\Desktop\\Linq\\linq\\sampledata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22773DDD-1A67-4A19-A8CE-6CB67E6698E9}|Linq\\Linq.csproj|solutionrelative:linq\\sampledata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22773DDD-1A67-4A19-A8CE-6CB67E6698E9}|Linq\\Linq.csproj|C:\\Users\\LOBEZNO\\Desktop\\Linq\\linq\\books.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22773DDD-1A67-4A19-A8CE-6CB67E6698E9}|Linq\\Linq.csproj|solutionrelative:linq\\books.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SampleData.cs",
+              "DocumentMoniker": "C:\\Users\\LOBEZNO\\Desktop\\Linq\\Linq\\SampleData.cs",
+              "RelativeDocumentMoniker": "Linq\\SampleData.cs",
+              "ToolTip": "C:\\Users\\LOBEZNO\\Desktop\\Linq\\Linq\\SampleData.cs",
+              "RelativeToolTip": "Linq\\SampleData.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T19:07:20.082Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Books.cs",
+              "DocumentMoniker": "C:\\Users\\LOBEZNO\\Desktop\\Linq\\Linq\\Books.cs",
+              "RelativeDocumentMoniker": "Linq\\Books.cs",
+              "ToolTip": "C:\\Users\\LOBEZNO\\Desktop\\Linq\\Linq\\Books.cs",
+              "RelativeToolTip": "Linq\\Books.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T18:00:42.079Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\LOBEZNO\\Desktop\\Linq\\Linq\\Program.cs",
+              "RelativeDocumentMoniker": "Linq\\Program.cs",
+              "ToolTip": "C:\\Users\\LOBEZNO\\Desktop\\Linq\\Linq\\Program.cs",
+              "RelativeToolTip": "Linq\\Program.cs",
+              "ViewState": "AgIAAFkBAAAAAAAAAAAAAHABAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T16:57:36.258Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

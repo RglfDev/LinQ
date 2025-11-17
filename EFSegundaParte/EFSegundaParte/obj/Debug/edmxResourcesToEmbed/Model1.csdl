@@ -1,0 +1,51 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema xmlns="http://schemas.microsoft.com/ado/2009/11/edm" xmlns:cg="http://schemas.microsoft.com/ado/2006/04/codegeneration" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" Namespace="Model1" Alias="Self" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" annotation:UseStrongSpatialTypes="false">
+  <EntityContainer Name="Model1Container" annotation:LazyLoadingEnabled="true">
+    <EntitySet Name="Personas" EntityType="Model1.Persona" />
+    <EntitySet Name="Clase_Animales" EntityType="Model1.Clase_Animal" />
+    <EntitySet Name="Mascotas" EntityType="Model1.Mascotas" />
+    <AssociationSet Name="Clase_AnimalMascotas" Association="Model1.Clase_AnimalMascotas">
+      <End Role="Clase_Animal" EntitySet="Clase_Animales" />
+      <End Role="Mascotas" EntitySet="Mascotas" />
+    </AssociationSet>
+    <AssociationSet Name="PersonaMascotas" Association="Model1.PersonaMascotas">
+      <End Role="Persona" EntitySet="Personas" />
+      <End Role="Mascotas" EntitySet="Mascotas" />
+    </AssociationSet>
+  </EntityContainer>
+  <EntityType Name="Persona">
+    <Key>
+      <PropertyRef Name="IdPersona" />
+    </Key>
+    <Property Name="IdPersona" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Nombre" Type="String" Nullable="false" />
+    <NavigationProperty Name="Mascotas" Relationship="Model1.PersonaMascotas" FromRole="Persona" ToRole="Mascotas" />
+  </EntityType>
+  <EntityType Name="Clase_Animal">
+    <Key>
+      <PropertyRef Name="IdClase" />
+    </Key>
+    <Property Name="IdClase" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Descripcion" Type="String" Nullable="false" />
+    <NavigationProperty Name="Mascotas" Relationship="Model1.Clase_AnimalMascotas" FromRole="Clase_Animal" ToRole="Mascotas" />
+  </EntityType>
+  <EntityType Name="Mascotas">
+    <Key>
+      <PropertyRef Name="IdMascota" />
+    </Key>
+    <Property Name="IdMascota" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Clase" Type="Int32" Nullable="false" />
+    <Property Name="Persona" Type="Int32" Nullable="false" />
+    <Property Name="Nombre" Type="String" Nullable="false" />
+    <NavigationProperty Name="Clase_Animal" Relationship="Model1.Clase_AnimalMascotas" FromRole="Mascotas" ToRole="Clase_Animal" />
+    <NavigationProperty Name="Persona1" Relationship="Model1.PersonaMascotas" FromRole="Mascotas" ToRole="Persona" />
+  </EntityType>
+  <Association Name="Clase_AnimalMascotas">
+    <End Type="Model1.Clase_Animal" Role="Clase_Animal" Multiplicity="1" />
+    <End Type="Model1.Mascotas" Role="Mascotas" Multiplicity="*" />
+  </Association>
+  <Association Name="PersonaMascotas">
+    <End Type="Model1.Persona" Role="Persona" Multiplicity="1" />
+    <End Type="Model1.Mascotas" Role="Mascotas" Multiplicity="*" />
+  </Association>
+</Schema>

@@ -1,0 +1,57 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Alumnos MCSD Tarde\\Desktop\\VS\\EFSegundaParte\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{877168F5-B617-42B6-9FEE-08F7687085EB}|EFSegundaParte\\EFSegundaParte.csproj|c:\\users\\alumnos mcsd tarde\\desktop\\vs\\efsegundaparte\\efsegundaparte\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{877168F5-B617-42B6-9FEE-08F7687085EB}|EFSegundaParte\\EFSegundaParte.csproj|solutionrelative:efsegundaparte\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{877168F5-B617-42B6-9FEE-08F7687085EB}|EFSegundaParte\\EFSegundaParte.csproj|C:\\Users\\Alumnos MCSD Tarde\\Desktop\\VS\\EFSegundaParte\\efsegundaparte\\mascotas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{877168F5-B617-42B6-9FEE-08F7687085EB}|EFSegundaParte\\EFSegundaParte.csproj|solutionrelative:efsegundaparte\\mascotas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Mascotas.cs",
+              "DocumentMoniker": "C:\\Users\\Alumnos MCSD Tarde\\Desktop\\VS\\EFSegundaParte\\EFSegundaParte\\Mascotas.cs",
+              "RelativeDocumentMoniker": "EFSegundaParte\\Mascotas.cs",
+              "ToolTip": "C:\\Users\\Alumnos MCSD Tarde\\Desktop\\VS\\EFSegundaParte\\EFSegundaParte\\Mascotas.cs",
+              "RelativeToolTip": "EFSegundaParte\\Mascotas.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T16:59:40.274Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Alumnos MCSD Tarde\\Desktop\\VS\\EFSegundaParte\\EFSegundaParte\\Program.cs",
+              "RelativeDocumentMoniker": "EFSegundaParte\\Program.cs",
+              "ToolTip": "C:\\Users\\Alumnos MCSD Tarde\\Desktop\\VS\\EFSegundaParte\\EFSegundaParte\\Program.cs",
+              "RelativeToolTip": "EFSegundaParte\\Program.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwDEAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T16:30:41.083Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

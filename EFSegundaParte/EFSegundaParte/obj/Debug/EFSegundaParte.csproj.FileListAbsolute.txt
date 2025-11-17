@@ -1,0 +1,13 @@
+C:\Users\Alumnos MCSD Tarde\Desktop\VS\EFSegundaParte\EFSegundaParte\bin\Debug\EFSegundaParte.exe.config
+C:\Users\Alumnos MCSD Tarde\Desktop\VS\EFSegundaParte\EFSegundaParte\bin\Debug\EFSegundaParte.exe
+C:\Users\Alumnos MCSD Tarde\Desktop\VS\EFSegundaParte\EFSegundaParte\bin\Debug\EFSegundaParte.pdb
+C:\Users\Alumnos MCSD Tarde\Desktop\VS\EFSegundaParte\EFSegundaParte\bin\Debug\EntityFramework.dll
+C:\Users\Alumnos MCSD Tarde\Desktop\VS\EFSegundaParte\EFSegundaParte\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\Alumnos MCSD Tarde\Desktop\VS\EFSegundaParte\EFSegundaParte\bin\Debug\EntityFramework.xml
+C:\Users\Alumnos MCSD Tarde\Desktop\VS\EFSegundaParte\EFSegundaParte\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\Alumnos MCSD Tarde\Desktop\VS\EFSegundaParte\EFSegundaParte\obj\Debug\EFSegundaParte.csproj.AssemblyReference.cache
+C:\Users\Alumnos MCSD Tarde\Desktop\VS\EFSegundaParte\EFSegundaParte\obj\Debug\EFSegundaParte.csproj.CoreCompileInputs.cache
+C:\Users\Alumnos MCSD Tarde\Desktop\VS\EFSegundaParte\EFSegundaParte\obj\Debug\EFSegund.27C2435B.Up2Date
+C:\Users\Alumnos MCSD Tarde\Desktop\VS\EFSegundaParte\EFSegundaParte\obj\Debug\EFSegundaParte.exe
+C:\Users\Alumnos MCSD Tarde\Desktop\VS\EFSegundaParte\EFSegundaParte\obj\Debug\EFSegundaParte.pdb
+C:\Users\Alumnos MCSD Tarde\Desktop\VS\EFSegundaParte\EFSegundaParte\obj\Debug\EFSegundaParte.exe.config

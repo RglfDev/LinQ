@@ -1,0 +1,8 @@
+C:\Users\LOBEZNO\Desktop\Developer\Tajamar\C#\Linq\AppLibros\AppLibros\bin\Debug\AppLibros.exe.config
+C:\Users\LOBEZNO\Desktop\Developer\Tajamar\C#\Linq\AppLibros\AppLibros\bin\Debug\AppLibros.exe
+C:\Users\LOBEZNO\Desktop\Developer\Tajamar\C#\Linq\AppLibros\AppLibros\bin\Debug\AppLibros.pdb
+C:\Users\LOBEZNO\Desktop\Developer\Tajamar\C#\Linq\AppLibros\AppLibros\obj\Debug\AppLibros.csproj.AssemblyReference.cache
+C:\Users\LOBEZNO\Desktop\Developer\Tajamar\C#\Linq\AppLibros\AppLibros\obj\Debug\AppLibros.csproj.CoreCompileInputs.cache
+C:\Users\LOBEZNO\Desktop\Developer\Tajamar\C#\Linq\AppLibros\AppLibros\obj\Debug\AppLibros.exe
+C:\Users\LOBEZNO\Desktop\Developer\Tajamar\C#\Linq\AppLibros\AppLibros\obj\Debug\AppLibros.pdb
+C:\Users\LOBEZNO\Desktop\Developer\Tajamar\C#\Linq\AppLibros\AppLibros\obj\Debug\AppLibros.exe.config
